@@ -1,0 +1,47 @@
+# Build / IDE
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+out/
+.DS_Store
+Thumbs.db
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+packages/
+
+# Node / frontend
+client/node_modules/
+client/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+!src/NoteIT.API/appsettings.Development.json
+**/appsettings.*.local.json
+*.db
+*.db-shm
+*.db-wal
+
+# Cursor / IDE
+.idea/
+*.iml
+.cursor/
